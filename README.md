@@ -2,6 +2,12 @@
 
 Персональный кабинет для работы с профилем, привычками, календарём, новостями и развлекательным контентом.
 
+<img width="482" height="632" alt="Снимок экрана 2026-12-11 122555" src="https://github.com/user-attachments/assets/dbe14c20-10a4-42b8-858a-28552a943846" />
+
+<img width="500" height="350" alt="Снимок экрана 2026-12-11 122725" src="https://github.com/user-attachments/assets/67c4a24d-537b-42ff-813b-70994299df37" />
+<img width="500" height="350" alt="Снимок экрана 2026-12-11 122617" src="https://github.com/user-attachments/assets/20787ecf-c7bf-4c0c-b9a3-50ef92d5fa41" />
+
+
 ## Основные возможности
 
 - Регистрация и вход с JWT-токеном.
